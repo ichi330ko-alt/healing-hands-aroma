@@ -104,6 +104,28 @@
 .career-item{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:13px 3px;border-bottom:1px solid #e8e0e9;font-size:12px;line-height:1.95;letter-spacing:.02em;overflow-wrap:anywhere}
 .career-year{font-weight:600;white-space:nowrap;color:#806d8c}
 @media(max-width:480px){.career{margin:20px auto}.career-item{grid-template-columns:62px minmax(0,1fr);gap:8px;font-size:12px;padding:12px 0}.bio .credentials{font-size:13px}}
+
+/* 訪問鍼灸マッサージ：アロマ案内とは分けた控えめなご案内 */
+.visit-service{max-width:570px;margin:44px auto 28px;padding:34px 28px 30px;border:1px solid #e0d8e1;background:#fcfaf9;text-align:center}
+.visit-service .eyebrow{color:#857593;font-size:11px;letter-spacing:.23em;text-transform:uppercase}
+.visit-service h2{font-size:21px;margin:10px 0 18px;letter-spacing:.07em;line-height:1.6}
+.visit-intro{font-size:14px;margin:0 0 22px;line-height:2}
+.visit-lines{border-top:1px solid #e6e0e5;text-align:left}
+.visit-line{border-bottom:1px solid #e6e0e5;padding:17px 4px}
+.visit-line h3{font-size:14px;margin:0 0 7px;font-weight:600;letter-spacing:.05em}
+.visit-line p{font-size:13px;margin:0;line-height:1.9}
+.visit-note{font-size:11px;color:#7c756f}
+.visit-fees{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:21px 0}
+.visit-fees>div{border:1px solid #ded6d9;background:white;padding:14px 9px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.visit-time{font-size:13px;color:#756776}
+.visit-fees strong{font-size:22px;font-weight:500;letter-spacing:.02em;line-height:1.5}
+.visit-fees small{font-size:11px;line-height:1.8;color:#756e70}
+.visit-more{font-size:13px;line-height:2;margin:10px 0 18px}
+.visit-link{display:inline-block;max-width:100%;background:#71826b;color:white;text-decoration:none;border-radius:30px;font:600 13px/1.6 system-ui,sans-serif;padding:12px 22px}
+.mobile-break{display:none}
+@media(max-width:700px){.visit-service{margin:37px 0 24px;padding:25px 17px}.visit-service h2{font-size:19px}.visit-intro{font-size:13px}.visit-fees{gap:8px}.visit-fees strong{font-size:19px}.visit-fees small{font-size:10px}.visit-more{font-size:12px}.mobile-break{display:block}.visit-link{font-size:12px;padding:12px 13px}}
+@media(max-width:380px){.visit-fees{grid-template-columns:1fr}.visit-fees strong{font-size:22px}}
+@media print{.visit-service{break-inside:avoid}.visit-link{border:1px solid #71826b;color:#71826b;background:white}}
 </style></head><body><header class="sitebar"><span>Healing hands｜アロマサロンのご案内</span><div class="actions"><a href="index.html">メニュー・ご予約</a><button type="button" onclick="window.print()">印刷・PDF保存</button></div></header>
 <main><article class="sheet lavender about-redesign">
   <div class="about-photo-panel">
@@ -114,7 +136,7 @@
       <img src="images/essential-oils.webp" alt="サロンで使用する精油" loading="eager">
       <img src="images/hand-treatment.webp" alt="手のトリートメントの施術風景" loading="eager">
       <img src="images/back-treatment.webp" alt="背中のトリートメントのイメージ" loading="eager">
-      <img src="images/pink-towels.webp" alt="サロンで用意したタオル" loading="eager">
+      <img src="images/pink-towels.webp" alt="サロンに用意したブラウンのタオル" loading="eager">
     </div>
   </div>
   <div class="about-content">
@@ -135,6 +157,21 @@
 <div class="career-item"><span class="career-year">2026年</span><div>公益社団法人 日本アロマ環境協会（AEAJ）認定校<br/>エルバアロマテラピースクール 卒業</div></div>
 </div>
 <p>長年、身体と向き合ってきた経験を大切にしながら、<br/>お一人おひとりのペースに寄り添う時間を心がけています。<br/>香りとともに、どうぞゆっくりお過ごしください。</p>
+    </section>
+    <section class="visit-service" aria-labelledby="visit-title">
+      <div class="eyebrow">Home Visit Service</div>
+      <h2 id="visit-title">訪問鍼灸マッサージのご案内</h2>
+      <p class="visit-intro">訪問鍼灸マッサージのご予約も承っております。</p>
+      <div class="visit-lines">
+        <div class="visit-line"><h3>保険診療</h3><p>医師の同意書が必要となります。<br><span class="visit-note">※医療保険（療養費）の適用には所定の条件があります。</span></p></div>
+        <div class="visit-line"><h3>自由診療・往診</h3><p>往診範囲：出張専門所在地より30分圏内</p></div>
+      </div>
+      <div class="visit-fees">
+        <div><span class="visit-time">45分</span><strong>5,500円</strong><small>税込・往診料込み</small></div>
+        <div><span class="visit-time">60分</span><strong>7,000円</strong><small>45分料金＋15分延長 1,500円</small></div>
+      </div>
+      <p class="visit-more">往診治療の詳細やご質問は、<br class="mobile-break">ビジネスLINEからお問い合わせください。</p>
+      <a class="visit-link" href="https://lin.ee/Vv7zXqy" target="_blank" rel="noopener noreferrer">LINEで訪問施術について問い合わせる</a>
     </section>
     <div class="separator">✦ ✦ ✦</div>
     <a class="navlink" href="index.html">← コース・料金・ご予約に戻る</a>
