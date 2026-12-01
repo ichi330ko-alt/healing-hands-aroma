@@ -96,6 +96,14 @@
  .about-content{padding:9mm 23mm 20mm}
  .about-content .aboutcopy{font-size:11pt;line-height:1.9}
 }
+
+/* 施術者プロフィールの年表：スマートフォンでも読みやすい改行 */
+.bio .credentials{line-height:2.0;letter-spacing:.03em}
+.bio .credentials strong{display:block;font-weight:600;margin-top:5px}
+.career{width:min(100%,490px);margin:22px auto 20px;text-align:left;border-top:1px solid #e8e0e9}
+.career-item{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:13px 3px;border-bottom:1px solid #e8e0e9;font-size:12px;line-height:1.95;letter-spacing:.02em;overflow-wrap:anywhere}
+.career-year{font-weight:600;white-space:nowrap;color:#806d8c}
+@media(max-width:480px){.career{margin:20px auto}.career-item{grid-template-columns:62px minmax(0,1fr);gap:8px;font-size:12px;padding:12px 0}.bio .credentials{font-size:13px}}
 </style></head><body><header class="sitebar"><span>Healing hands｜アロマサロンのご案内</span><div class="actions"><a href="index.html">メニュー・ご予約</a><button type="button" onclick="window.print()">印刷・PDF保存</button></div></header>
 <main><article class="sheet lavender about-redesign">
   <div class="about-photo-panel">
@@ -104,9 +112,9 @@
     <div class="rule"></div>
     <div class="about-gallery">
       <img src="images/essential-oils.webp" alt="サロンで使用する精油" loading="eager">
-      <img src="images/pink-towels.webp" alt="サロンで用意したタオル" loading="eager">
-      <img src="images/lounge.webp" alt="サロンのくつろぎスペースにある緑のソファ" loading="eager">
       <img src="images/hand-treatment.webp" alt="手のトリートメントの施術風景" loading="eager">
+      <img src="images/back-treatment.webp" alt="背中のトリートメントのイメージ" loading="eager">
+      <img src="images/pink-towels.webp" alt="サロンで用意したタオル" loading="eager">
     </div>
   </div>
   <div class="about-content">
@@ -120,8 +128,13 @@
       <div class="eyebrow">Therapist</div>
       <h2 style="margin:8px 0">施術者のご紹介</h2>
       <div class="name">徳丸 薫</div>
-      <p>はり師・きゅう師<br>あん摩マッサージ指圧師<br>施術経験 約30年<br>AEAJ認定アロマセラピスト</p>
-      <p>長年、身体と向き合ってきた経験を大切にしながら、<br>お一人おひとりのペースに寄り添う時間を心がけています。<br>香りとともに、どうぞゆっくりお過ごしください。</p>
+<p class="credentials">はり師・きゅう師<br/>あん摩マッサージ指圧師<br/><strong>施術経験 約30年</strong></p>
+<div class="career" aria-label="施術者の経歴">
+<div class="career-item"><span class="career-year">1998年</span><div>東海医療学園専門学校 卒業<br/>医道の日本賞 受賞<br/>はり師・きゅう師・あん摩マッサージ指圧師の国家資格取得</div></div>
+<div class="career-item"><span class="career-year">2006年</span><div>千葉県から北海道札幌市へ移住<br/>訪問専門の鍼灸マッサージを開業</div></div>
+<div class="career-item"><span class="career-year">2026年</span><div>公益社団法人 日本アロマ環境協会（AEAJ）認定校<br/>エルバアロマテラピースクール 卒業</div></div>
+</div>
+<p>長年、身体と向き合ってきた経験を大切にしながら、<br/>お一人おひとりのペースに寄り添う時間を心がけています。<br/>香りとともに、どうぞゆっくりお過ごしください。</p>
     </section>
     <div class="separator">✦ ✦ ✦</div>
     <a class="navlink" href="index.html">← コース・料金・ご予約に戻る</a>
